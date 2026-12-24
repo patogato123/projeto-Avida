@@ -513,6 +513,7 @@ func (w *World) Step() {
 	w.solveBonds()
 	w.resolveCollisions()
 	w.formOrganisms()
+	w.fuseOrganismsVoluntarily()
 	w.shareEnergy()
 	w.predation()
 	w.parasitism()
